@@ -1,0 +1,13 @@
+Movie_ID,Presupuesto_Millones,Recaudacion_Millones,Genero,Etiqueta_Conocida
+MOV-001,2.0,8,Cine Indie,0
+MOV-002,3.0,12,Documental,-1
+MOV-003,1.5,6,Cine Arte,-1
+MOV-004,4.0,15,Terror Bajo Costo,-1
+MOV-005,180.0,750,Superhéroes,2
+MOV-006,220.0,920,Ciencia Ficción,-1
+MOV-007,200.0,850,Blockbuster,-1
+MOV-008,250.0,1100,Superhéroes,-1
+MOV-009,35.0,95,Comedia,1
+MOV-010,45.0,120,Drama,-1
+MOV-011,30.0,85,Romance,-1
+MOV-012,40.0,110,Comedia,-1
